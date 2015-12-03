@@ -6,6 +6,13 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Checkpoint 3
 
+1. [Exception not always halt #37](https://github.com/yuwang17/ece391/issues/37)
+
+- "Programs execute to completion, so you need not write a scheduler or deal with the timer chip yet, but you do need to be able to squash programs if they generate exceptions, returning control to the shell in such cases.", according to Page 8 in MP3 handout
+
+- Nov 15th
+- Fixed in 5 days
+
 #### Checkpoint 4
 
 #### Checkpoint 5
