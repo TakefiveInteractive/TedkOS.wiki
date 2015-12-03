@@ -1,5 +1,5 @@
 1. exec() actually creates a new *Process*
-  1. and it's the only function to create a new process
+  1. and it's the only function to create a new **user** process
 2. fork() creates a new *Thread*
   1. this is not very useful for CP5, thus possibly going to be postponed.
 3. makeKThread() creates a new Kernel "Process" (A new *process* with a single kernel thread).
