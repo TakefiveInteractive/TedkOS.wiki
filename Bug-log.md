@@ -4,13 +4,13 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Checkpoint 2
 
-### Checkpoint 3
+#### Checkpoint 3
 
-### Checkpoint 4
+#### Checkpoint 4
 
-### Checkpoint 5
+#### Checkpoint 5
 
-### Extra
+#### Extra
 
 1. [Moving mouse wrecks havoc in text mode #54](https://github.com/yuwang17/ece391/issues/54)
 
