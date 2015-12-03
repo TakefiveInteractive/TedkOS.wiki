@@ -34,7 +34,7 @@ We have to split all "blocking" into two pieces:
 
 either interrupt handler & tasklet, or before-blocking and after-blocking.
 
-### Decision: allow/disallow "blocking"
+### Decision: allow/disallow "blocking" **inside syscall**
 
 Disallow "blocking". Use "before-blocking" + "after-blocking". (the tasklet method would create an empty task let)
 
