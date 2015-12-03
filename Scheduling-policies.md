@@ -18,11 +18,11 @@
 3. We use makeKThread to instantiate the 4 different shells on the 4 Text-mode Terminals.
   1. Because: if we use fork() to accomplish this, fork() must be able to move some program from terminal 0 to terminal 3, which is unsafe and breaks abstraction.
 
-### about tasklets
+### About tasklets
 
 Just use makeKThread() in the interrupt handler.
 
-### about terminal read & blocking:
+### About terminal read & blocking:
 
 ##### If we allow "blocking inside syscall":
 
@@ -33,6 +33,10 @@ Easy. block the syscall and wake it when interrupt arrives.
 We have to split all "blocking" into two pieces:
 
 either interrupt handler & tasklet, or before-blocking and after-blocking.
+
+### Decision: allow/disallow "blocking"
+
+Disallow "blocking". Use "before-blocking" + "after-blocking". (the tasklet method would create an empty task let)
 
 ### About signals:
 
