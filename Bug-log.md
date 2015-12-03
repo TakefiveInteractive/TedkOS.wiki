@@ -4,6 +4,13 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Checkpoint 2
 
+1.[Terminal Buffer #29](https://github.com/yuwang17/ece391/issues/29)
+
+- Should ban user from typing after 128 words
+- FIX: Add a restriction for our Ring Buffer
+- Nov 10th
+- Fixed in 1 day 
+
 #### Checkpoint 3
 
 1. [Exception not always halt #37](https://github.com/yuwang17/ece391/issues/37)
@@ -21,5 +28,6 @@ All the issues on Github will have details about all the bugs. Here we just list
 1. [Moving mouse wrecks havoc in text mode #54](https://github.com/yuwang17/ece391/issues/54)
 
 - Happens because text and video memory overlaps at the video card level
+- FIX: Separate text mode/video mode mem explicitly 
 - Dec 3rd
 - Fixed in 1hr
