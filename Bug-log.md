@@ -40,14 +40,14 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Extra
 
-- [Moving mouse wrecks havoc in text mode #54](https://github.com/yuwang17/ece391/issues/54)
+1. [Moving mouse wrecks havoc in text mode #54](https://github.com/yuwang17/ece391/issues/54)
 
 - Happens because text and video memory overlaps at the video card level
 - FIX: Separate text mode/video mode mem explicitly 
 - Dec 3rd
 - Fixed in 1hr
 
-- [move mouse will be recognized as DOUBLE_CLICK #55](https://github.com/yuwang17/ece391/issues/55)
+2. [move mouse will be recognized as DOUBLE_CLICK #55](https://github.com/yuwang17/ece391/issues/55)
 
 - Happens when we move the mouse, the mouse-handler need to be fixed
 - FIX: Rewrite the logic for double click & single click
