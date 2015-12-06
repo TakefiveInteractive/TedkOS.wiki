@@ -21,6 +21,13 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Checkpoint 4
 
+1. [Getargs bug #42](https://github.com/yuwang17/ece391/issues/42)
+
+- "If one types "cat frame0.txt", frame0.txt will be printed to screen, as expected. However, after that if someone types "cat" again, with no arguments cat will not exit with error and instead prints frame0.txt, which is not a good behavior."
+- FIX: Deal with more corner case like this 
+- Nov 20th
+- Fixed in 1 day
+
 #### Checkpoint 5
 
 #### Extra
