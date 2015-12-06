@@ -47,6 +47,7 @@ All the issues on Github will have details about all the bugs. Here we just list
 - Dec 3rd
 - Fixed in 1hr
 
+
 2. [move mouse will be recognized as DOUBLE_CLICK #55](https://github.com/yuwang17/ece391/issues/55)
 
 - Happens when we move the mouse, the mouse-handler need to be fixed
