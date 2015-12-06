@@ -13,7 +13,7 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Checkpoint 3
 
-1. [Exception not always halt #37](https://github.com/yuwang17/ece391/issues/37)
+1.[Exception not always halt #37](https://github.com/yuwang17/ece391/issues/37)
 
 - "Programs execute to completion, so you need not write a scheduler or deal with the timer chip yet, but you do need to be able to squash programs if they generate exceptions, returning control to the shell in such cases.", according to Page 8 in MP3 handout
 - Nov 15th
@@ -21,7 +21,7 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Checkpoint 4
 
-1. [Getargs bug #42](https://github.com/yuwang17/ece391/issues/42)
+1.[Getargs bug #42](https://github.com/yuwang17/ece391/issues/42)
 
 - "If one types "cat frame0.txt", frame0.txt will be printed to screen, as expected. However, after that if someone types "cat" again, with no arguments cat will not exit with error and instead prints frame0.txt, which is not a good behavior."
 - FIX: Deal with more corner case like this 
@@ -30,7 +30,7 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Checkpoint 5
 
-1. [Page fault after running many processes #48](https://github.com/yuwang17/ece391/issues/48)
+1.[Page fault after running many processes #48](https://github.com/yuwang17/ece391/issues/48)
 
 - Happens after running 62 ```ls```s
 - "Real reason: processDesc is messed up:
@@ -40,7 +40,7 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Extra
 
-1. [Moving mouse wrecks havoc in text mode #54](https://github.com/yuwang17/ece391/issues/54)
+1.[Moving mouse wrecks havoc in text mode #54](https://github.com/yuwang17/ece391/issues/54)
 
 - Happens because text and video memory overlaps at the video card level
 - FIX: Separate text mode/video mode mem explicitly 
@@ -48,7 +48,7 @@ All the issues on Github will have details about all the bugs. Here we just list
 - Fixed in 1hr
 
 
-2. [move mouse will be recognized as DOUBLE_CLICK #55](https://github.com/yuwang17/ece391/issues/55)
+2.[move mouse will be recognized as DOUBLE_CLICK #55](https://github.com/yuwang17/ece391/issues/55)
 
 - Happens when we move the mouse, the mouse-handler need to be fixed
 - FIX: Rewrite the logic for double click & single click
