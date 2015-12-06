@@ -30,6 +30,15 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Checkpoint 5
 
+1. [Page fault after running many processes #48](https://github.com/yuwang17/ece391/issues/48)
+
+- Happens after running 62 ```ls```s
+- "Real reason: processDesc is messed up:
+
+(At every breakpoint, the first printed variable is theDispatcher, the second is processDesc)"
+- Nov 28th
+- Fixed in 2 days
+
 #### Extra
 
 1. [Moving mouse wrecks havoc in text mode #54](https://github.com/yuwang17/ece391/issues/54)
