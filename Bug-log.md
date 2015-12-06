@@ -34,7 +34,6 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 - Happens after running 62 ```ls```s
 - "Real reason: processDesc is messed up:
-
 (At every breakpoint, the first printed variable is theDispatcher, the second is processDesc)"
 - Nov 28th
 - Fixed in 2 days
