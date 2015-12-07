@@ -2,7 +2,7 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Checkpoint 1
 
-No Bug, for real
+No Bug, for real, cuz we're awesome :P
 
 #### Checkpoint 2
 
