@@ -4,4 +4,6 @@
 
 - syscall: How to use syscall to interact with a device (syscall read/write)
 
-- Why C++?
+- Why C++? :100: 
+
+- Where is the PCB? When to use ```popall``` &  ```pushall```
