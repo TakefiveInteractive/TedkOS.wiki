@@ -19,6 +19,12 @@ All the issues on Github will have details about all the bugs. Here we just list
 - Nov 15th
 - Fixed in 5 days
 
+2.[TSS.ESP0 should be maintained only by Scheduler #27](https://github.com/yuwang17/ece391/issues/27)
+
+- "Everytime you do a context switch, TSS.ESP0 is NOT SAVED by Scheduler (a discrepancy to fix), thus sys halt still needs to update TSS.ESP0 THIS IS WRONG!! MUST BE UPDATED BY SCHEDULER!!! (IF nested interrupt happens during sys-halt: then the inner interrupt will already be using the stack we were trying to switch to!!!"
+- Nov 16th
+- Fixed in 1 day
+
 #### Checkpoint 4
 
 1.[Getargs bug #42](https://github.com/yuwang17/ece391/issues/42)
