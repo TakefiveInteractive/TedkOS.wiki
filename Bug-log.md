@@ -37,6 +37,9 @@ No Bug, for real, cuz we're awesome :P
 - Fixed in 1 day
 
 
+2.[ls: verylargetxtwithverylongname.txt disappeared #41](https://github.com/yuwang17/ece391/issues/41)
+
+
 #### Checkpoint 5
 
 1.[Page fault after running many processes #48](https://github.com/yuwang17/ece391/issues/48)
@@ -78,3 +81,11 @@ No Bug, for real, cuz we're awesome :P
 - FIX:"Gets rid of dirty paging hacks before reading files."
 - Nov 16
 - Fixed in 1 day
+
+##### Bugs in TA's files
+
+1.Cannot compile given code in ```lib.h```
+
+- located in ```lib.h```
+- cannot compile the code with ```outl()```
+- can compile before since it's lazy compilation, these part has never be used 
