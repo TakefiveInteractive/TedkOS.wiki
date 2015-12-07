@@ -60,3 +60,10 @@ All the issues on Github will have details about all the bugs. Here we just list
 - FIX: Rewrite the logic for double click & single click
 - Dec 2nd
 - Fixed in 1 day
+
+3.[Map kiss fs to high virtual memory. #39](https://github.com/yuwang17/ece391/issues/39)
+
+- "Calculate number of physical pages needed (~9 = 36mb) and map them to a continuous region in virtual memory. Gets rid of dirty paging hacks before reading files."
+- FIX:
+-
+-
