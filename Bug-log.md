@@ -89,3 +89,19 @@ No Bug, for real, cuz we're awesome :P
 - located in ```lib.h```
 - cannot compile the code with ```outl()```
 - can compile before since it's lazy compilation, these part has never be used 
+
+
+##### Bugs in Makefile & Compiler
+
+1.Makefile cannot find files in ```./*/*```
+
+- Cannot find files in place such as subdirs/subdirs
+- Fix with the help of StackOverFlow & Google, change Makefile largely
+- Fixed in 7 days
+
+2.NTFS cannot support symlink, which is required for our cross compiler
+
+- When compile in network drive (NTFS on Windows), symlink is disabled
+- The cross compiler require symlink, and wo it the compiler cannot work
+- FIX: ```zip``` the compiler under *nix to ```tar.gz``` and extract it out, all the symlink will be extracted to things like dirs/subdirs 
+- Fixed in 7 days
