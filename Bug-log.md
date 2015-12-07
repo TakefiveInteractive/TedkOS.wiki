@@ -39,6 +39,10 @@ No Bug, for real, cuz we're awesome :P
 
 2.[ls: verylargetxtwithverylongname.txt disappeared #41](https://github.com/yuwang17/ece391/issues/41)
 
+- when ```ls```, ```verylargetxtwithverylongname.txt``` disappeared
+- FIX: For the last file we still need to get the file name, a simply ```if else``` corner case
+- Nov 21st
+- Fixed in 1 day
 
 #### Checkpoint 5
 
