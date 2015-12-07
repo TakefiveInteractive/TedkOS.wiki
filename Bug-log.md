@@ -2,6 +2,8 @@ All the issues on Github will have details about all the bugs. Here we just list
 
 #### Checkpoint 1
 
+No Bug, for real
+
 #### Checkpoint 2
 
 1.[Terminal Buffer #29](https://github.com/yuwang17/ece391/issues/29)
