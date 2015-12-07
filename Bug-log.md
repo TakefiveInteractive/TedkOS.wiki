@@ -47,6 +47,14 @@ No Bug, for real, cuz we're awesome :P
 - Nov 28th
 - Fixed in 2 days
 
+2.["ls" halt() crashes all the running processes, if long-lasting process exists. #63](https://github.com/yuwang17/ece391/issues/63)
+
+- Reproducible by running either pingpong, or testvidmap.converted, or fish while repeatedly running "ls".
+- Reason: when working on vidmap, we change the cpu paging but we forget to change back before sched 
+- FIX: change the cpu paging back to the process to be sched
+- Dec 4th
+- Fixed in 2 days
+
 #### Extra
 
 1.[Moving mouse wrecks havoc in text mode #54](https://github.com/yuwang17/ece391/issues/54)
