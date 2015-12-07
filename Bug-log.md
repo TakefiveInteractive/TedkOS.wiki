@@ -7,7 +7,7 @@ All the issues on Github will have details about all the bugs. Here we just list
 1.[Terminal Buffer #29](https://github.com/yuwang17/ece391/issues/29)
 
 - Should ban user from typing after 128 words
-- FIX: Add a restriction for our Ring Buffer
+- FIX: Disabled our Ring Buffer
 - Nov 10th
 - Fixed in 1 day 
 
