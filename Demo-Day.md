@@ -3,6 +3,7 @@ Formal attire
 
 ## Before launching OS
 ### Written in C++
+In fact, C++14 or C++1y
 
 #### Maybe type
 
@@ -23,6 +24,13 @@ Implemented `sbrk`
 ### Read and write hard drive
 
 ### Play music
+Driver for Sound Blaster 16.
+
+### Real mode support
+
+### Mouse support
+
+### I/O wait queues
 
 ## After launching OS
 ### GUI
