@@ -15,9 +15,9 @@ In fact, C++14 or C++1y
 #### Automatic resource release
 - `AutoSpinLock` and `unique_ptr`
 
-- `AutoSpinLock`
-1. Through use of C++'s constructor and destructor, when the lock is out of scope, it will be auto released.
-2. Sample Usage: 
+##### `AutoSpinLock`
+- Through use of C++'s constructor and destructor, when the lock is out of scope, it will be auto released.
+-  Sample Usage: 
 ```C++
     AutoSpinLock lock(&mouse_draw_lock);
 ```
