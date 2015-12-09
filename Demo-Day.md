@@ -3,7 +3,7 @@ Formal attire
 
 ## Before launching OS
 ### Written in C++
-In fact, C++14 or C++1y
+In fact, `C++14` or `C++1y`
 
 #### Maybe type
 
