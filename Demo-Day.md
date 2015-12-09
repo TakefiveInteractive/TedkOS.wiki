@@ -72,4 +72,13 @@ Someone asserted that our OS is *not* a usable OS, we'd beg to differ. You can w
 
 Write a factorial program.
 
+```lisp
+(defun factorial (n)
+  (if (= n 0)
+      1
+      (* n (factorial (- n 1))) ) )
+
+(loop for i from 0 to 16
+   do (format t "~D! = ~D~%" i (factorial i)) )
+```
 Write code to get number of active processes in the system.
