@@ -21,7 +21,6 @@ In fact, C++14 or C++1y
 ```C++
     AutoSpinLock lock(&mouse_draw_lock);
 ```
-and that's it
 
 
 #### Code reuse through templates
