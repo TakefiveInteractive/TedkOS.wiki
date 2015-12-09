@@ -8,7 +8,8 @@ In fact, `C++14` or `C++1y`
 #### Maybe type
 
 - May reminds you of `Swift`'s `!` operator (auto unboxing)
-
+- If you are not sure what type it is, then it is `Maybe` Type.
+- Auto unboxing (through operator overide), existence check
 
 #### Fops abstraction
 
