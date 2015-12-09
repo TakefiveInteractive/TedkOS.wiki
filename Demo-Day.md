@@ -19,7 +19,7 @@ In fact, `C++14` or `C++1y`
 - Through use of C++'s constructor and destructor, when the lock is out of scope, it will be auto released.
 -  Sample Usage: 
 ```C++
-    AutoSpinLock lock(&mouse_draw_lock);
+    AutoSpinLock lock(&mouse_draw_lock);//done, that's all!
 ```
 
 
