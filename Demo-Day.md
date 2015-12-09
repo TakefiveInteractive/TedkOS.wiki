@@ -15,6 +15,7 @@ In fact, `C++14` or `C++1y`
 ```C++
 Maybe<Int> value = hashTable(key);//no need to check if exists or not
 ```
+- `>>` override for lambda (DETAILS HERE)
 
 #### Fops abstraction
 
