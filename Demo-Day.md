@@ -28,7 +28,9 @@ Maybe<Int> value = hashTable(key);//no need to check if exists or not
 ```C++
     AutoSpinLock lock(&mouse_draw_lock);//done, that's all!
 ```
-
+#####`unique_ptr`
+- Ported from `boost` library
+- DETAILS HERE
 
 #### Code reuse through templates
 
