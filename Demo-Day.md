@@ -1,7 +1,7 @@
 ## Dress code
 Formal attire
 
-## Items
+## Before launching OS
 ### Written in C++
 
 #### Maybe type
@@ -17,6 +17,9 @@ Using slabs with template metaprogramming
 
 ### Read and write hard drive
 
+### Play music
+
+## After launching OS
 ### GUI
 
 ### Lisp
