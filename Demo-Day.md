@@ -12,7 +12,8 @@ Formal attire
 
 ### Code reuse through templates
 
-## Kernel level dynamic memory allocation using slabs with template metaprogramming
+## Kernel level dynamic memory allocation
+Using slabs with template metaprogramming
 
 ## Read and write hard drive
 
