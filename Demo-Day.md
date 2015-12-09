@@ -32,6 +32,9 @@ Driver for Sound Blaster 16.
 
 ### I/O wait queues
 
+### Extra Linux syscalls
+lseek, lstat, sbrk
+
 ## After launching OS
 ### GUI
 
