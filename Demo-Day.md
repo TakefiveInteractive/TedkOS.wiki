@@ -45,7 +45,7 @@ Implemented `sbrk`
 ### Read and write hard drive
 
 ### Play music
-Driver for Sound Blaster 16.
+- Driver for Sound Blaster 16.
 
 ### Real mode support
 
