@@ -15,6 +15,11 @@ Formal attire
 ### Kernel level dynamic memory allocation
 Using slabs with template metaprogramming
 
+### User level dynamic memory allocation
+Implemented `sbrk`
+
+### Ported C library
+
 ### Read and write hard drive
 
 ### Play music
