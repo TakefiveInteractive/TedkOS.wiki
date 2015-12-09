@@ -12,7 +12,7 @@ In fact, C++14 or C++1y
 #### Fops abstraction
 
 #### Automatic resource release
-- ```AutoSpinLock``` and `unique_ptr`
+- `AutoSpinLock` and `unique_ptr`
 
 #### Code reuse through templates
 
@@ -36,7 +36,7 @@ Driver for Sound Blaster 16.
 ### I/O wait queues
 
 ### Extra Linux syscalls
-lseek, lstat, sbrk
+`lseek`, `lstat`, `sbrk`
 
 ## After launching OS
 ### GUI
