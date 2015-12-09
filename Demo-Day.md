@@ -10,7 +10,7 @@ In fact, C++14 or C++1y
 #### Fops abstraction
 
 #### Automatic resource release
-`AutoSpinLock` and `uniq_ptr`
+`AutoSpinLock` and `unique_ptr`
 
 #### Code reuse through templates
 
