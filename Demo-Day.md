@@ -1,25 +1,25 @@
-# Dress code
+## Dress code
 Formal attire
 
-# Items
-## Written in C++
+## Items
+### Written in C++
 
-### Maybe type
+#### Maybe type
 
-### Fops abstraction
+#### Fops abstraction
 
-### AutoSpinLock
+#### Automatic resource release
 
-### Code reuse through templates
+#### Code reuse through templates
 
-## Kernel level dynamic memory allocation
+### Kernel level dynamic memory allocation
 Using slabs with template metaprogramming
 
-## Read and write hard drive
+### Read and write hard drive
 
-## GUI
+### GUI
 
-## Lisp
+### Lisp
 Someone asserted that our OS is *not* a usable OS, we'd beg to differ. You can write programs in our OS. In fact, as a dedication to the widespread use of functional syntax in our system, the kernel supports the oldest functional language of all: Lisp. Simply hit `alt-fn-f10` and you'll see the lisp interface.
 
 Write a factorial program.
