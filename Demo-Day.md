@@ -63,7 +63,7 @@ Implemented `sbrk`
 ## After launching OS
 ### GUI
 
-- Duang!
+- Duang!~~~
 - With Desktop, Window System, Mouse and `DrawNikita`&`DrawTAs`
 - HD Display Support
 - Font Display Support
