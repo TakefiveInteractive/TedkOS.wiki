@@ -65,6 +65,7 @@ Implemented `sbrk`
 
 - With Desktop, Window System, Mouse and `DrawNikita`
 - HD Display Support
+- Font Display Support
 
 
 ### Lisp
