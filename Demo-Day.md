@@ -19,6 +19,12 @@ Maybe<Int> value = hashTable(key);//no need to check if exists or not
 
 #### 2. Fops abstraction
 
+- With only 2 abstract function: read() and write() 
+- File descriptor IS the implementation of fops
+- open() is constructor and close() is destructor
+- C++ constructor cannot fail? Wrap it in Maybe type
+- Driver knows nothing about the file system
+
 #### 3. Automatic resource release
 - `AutoSpinLock` and `unique_ptr`
 
