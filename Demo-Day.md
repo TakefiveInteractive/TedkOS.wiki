@@ -5,7 +5,7 @@ Formal attire
 ### Written in C++
 In fact, `C++14` or `C++1y`
 
-#### 1.Maybe type
+#### 1. Maybe type
 
 - May reminds you of `Swift`'s `!` operator (auto unboxing)
 - If you are not sure what type it is, then it is `Maybe` Type.
@@ -17,9 +17,9 @@ Maybe<Int> value = hashTable(key);//no need to check if exists or not
 ```
 - `>>` overload for lambda (DETAILS HERE)
 
-#### 2.Fops abstraction
+#### 2. Fops abstraction
 
-#### 3.Automatic resource release
+#### 3. Automatic resource release
 - `AutoSpinLock` and `unique_ptr`
 
 ##### `AutoSpinLock`
