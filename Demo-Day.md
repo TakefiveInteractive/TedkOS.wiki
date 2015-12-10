@@ -32,7 +32,7 @@ Maybe<Int> value = hashTable(key);//no need to check if exists or not
 - Ported from `boost` library
 - DETAILS HERE
 
-#### 4.Code reuse through templates
+#### 4. Code reuse through templates
 
 ### Kernel level dynamic memory allocation
 Using slabs with template metaprogramming
