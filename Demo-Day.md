@@ -29,7 +29,7 @@ Maybe<Int> value = hashTable(key);//no need to check if exists or not
 - `AutoSpinLock` and `unique_ptr`
 
 ##### `AutoSpinLock`
-- Through use of C++'s constructor and destructor, when the lock is out of scope, it will be auto released.
+- Through using constructor & destructor, when the lock is out of scope, it will be auto released.
 -  Sample Usage: 
 ```C++
     AutoSpinLock lock(&mouse_draw_lock);//done, that's all!
