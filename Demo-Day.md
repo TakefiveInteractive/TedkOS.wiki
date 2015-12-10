@@ -37,7 +37,7 @@ Maybe<Int> value = hashTable(key);//no need to check if exists or not
 #####`unique_ptr`
 - Ported from `boost` library
 - Everything malloc() will be automatically free()
-- So,GC
+- So,it is GC
 
 #### 4. Code reuse through templates
 
