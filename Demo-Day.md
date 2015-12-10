@@ -64,7 +64,7 @@ Implemented `sbrk`
 ### GUI
 
 - Duang!
-- With Desktop, Window System, Mouse and `DrawNikita`
+- With Desktop, Window System, Mouse and `DrawNikita`&`DrawTAs`
 - HD Display Support
 - Font Display Support
 
