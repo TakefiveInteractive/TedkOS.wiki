@@ -48,13 +48,16 @@ Using slabs with template metaprogramming
 Implemented `sbrk`
 
 ### Ported C library
+- whole C std, ready for use
 
 ### Read and write hard drive
+- DMA for maximum efficiency
 
 ### Play music
 - Driver for Sound Blaster 16.
 
 ### Real mode support
+- Display all in HD
 
 ### Mouse support
 - Left/Right Click, Double Click, Move support
