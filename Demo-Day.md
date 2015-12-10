@@ -9,13 +9,13 @@ In fact, `C++14` or `C++1y`
 
 - May reminds you of `Swift`'s `!` operator (auto unboxing)
 - If you are not sure what type it is, then it is `Maybe` Type.
-- Auto unboxing (through operator `+` override), existence check
+- Auto unboxing (through operator `+` overload), existence check
 - Sample Usage:
 
 ```C++
 Maybe<Int> value = hashTable(key);//no need to check if exists or not
 ```
-- `>>` override for lambda (DETAILS HERE)
+- `>>` overload for lambda (DETAILS HERE)
 
 #### Fops abstraction
 
