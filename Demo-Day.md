@@ -60,8 +60,7 @@ Implemented `sbrk`
 - Display all in HD
 
 ### Mouse support
-- Left/Right Click, Double Click, Move support
-- Integrated with our GUI
+- Left/Right/Double Click, Move support
 - We have a live stream for the process [Rendering mouse in our OS LIVE](https://www.livecoding.tv/musician/)
 - And we hit the **Top 1** and get **Featured**! WOW
 
