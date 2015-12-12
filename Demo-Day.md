@@ -51,13 +51,13 @@ Implemented `sbrk`
 - whole C std, ready for use
 
 ### Read and write hard drive
-- DMA for maximum efficiency
+- We implemented DMA driver instead of PIO for maximum efficiency
 
 ### Play music
 - Driver for Sound Blaster 16.
 
 ### Real mode support
-- Display all in HD
+- It enables our OS to access VBE and switch to HD GUI mode.
 
 ### Mouse support
 - Left/Right/Double Click, Move support
@@ -66,7 +66,7 @@ Implemented `sbrk`
 
 ### I/O wait queues
 
-### Extra Linux syscalls
+### Some POSIX syscalls
 `lseek`, `lstat`, `sbrk`
 
 ## After launching OS
