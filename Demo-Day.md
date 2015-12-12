@@ -79,6 +79,12 @@ Implemented `sbrk`
 
 
 ### Lisp
+
+(Commented out)
+
+Is this already implemented?
+
+<!---
 Someone asserted that our OS is *not* a usable OS, we'd beg to differ. You can write programs in our OS. In fact, as a dedication to the widespread use of functional syntax in our system, the kernel supports the oldest functional language of all: Lisp. Simply hit `alt-fn-f10` and you'll see the lisp interface.
 
 Write a factorial program.
@@ -93,3 +99,5 @@ Write a factorial program.
    do (format t "~D! = ~D~%" i (factorial i)) )
 ```
 Write code to get number of active processes in the system.
+
+-->
